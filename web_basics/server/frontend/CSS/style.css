@@ -1,0 +1,46 @@
+/* div{
+    background-color: gray;
+    padding : 2px;
+    margin : 2px;
+    height : 100px;
+    width : 100px;
+} */
+body {
+     font-size: 25px;
+}
+.container{
+    margin : 0px;
+}
+.container-fluid{
+    margin : 20px;
+}
+div {
+    background-color: lightgray;
+    margin : 50px;
+    font-weight : 600;
+    margin : 10px;
+}
+
+table,th,tr,td{
+    font-size: 10px;
+    border : 1px solid black;
+    border-collapse: collapse;
+}
+
+table {
+    margin : auto;
+}
+header {
+    font-size: 35px;
+}
+#header{
+    margin : 40px;
+}
+#tag1{
+    font-size: 30px;
+}
+.list{
+    background-color: aqua;
+}
+
+/* pseudo selector , attribute selector  */
